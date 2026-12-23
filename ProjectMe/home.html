@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+    <link rel="icon" href="/Images/logo nuck.png">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-slate-950 text-white">
+    <!-- Navbar -->
+    <header
+      class="bg-slate-900/90 backdrop-blur-md border-b border-slate-800 sticky top-0 z-50">
+      <nav
+        class="w-full px-6 py-5 grid grid-cols-[1fr_auto_1fr] items-center gap-4"
+      >
+        <!-- Logo: Left -->
+        <a
+          href="home.html"
+          class="text-2xl font-extrabold tracking-wide justify-self-start">
+          RITHII
+          <span class="text-blue-500">D</span
+          ><span class="text-green-500">E</span
+          ><span class="text-red-500">V</span>
+        </a>
+
+        <!-- Menu: Center -->
+        <div class="flex flex-wrap justify-center gap-4 md:gap-6 text-ms md:text-base font-medium">
+          <a href="home.html" class="text-xl text-cyan-400">Home</a>
+
+          <a href="about.html" class="text-xl hover:text-cyan-400 transition">About</a>
+
+          <a href="skills.html" class="text-xl hover:text-cyan-400 transition">Skills</a>
+
+          <a href="projects.html" class="text-xl hover:text-cyan-400 transition">Projects</a>
+
+          <a href="courses.html" class="text-xl hover:text-cyan-400 transition">Courses</a
+          >
+          <a href="teams.html" class="text-xl hover:text-cyan-400 transition">Teams</a>
+
+          <a href="contact.html" class="text-xl hover:text-cyan-400 transition">Contact</a
+          >
+        </div>
+
+        <!-- Settings: Right -->
+        <a
+          href="settings.html"
+          class="justify-self-end hover:rotate-45 transition duration-300"
+          title="Settings"
+        >
+          <img
+            src="/Images/settings.png"
+            alt="Settings"
+            class="w-8 h-8 object-contain"
+          />
+        </a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section
+        class="min-h-[85vh] flex items-center px-6 py-20 relative overflow-hidden"
+      >
+        <!-- Background Decoration -->
+        <div
+          class="absolute top-20 left-10 w-72 h-72 bg-blue-600/10 rounded-full blur-3xl"
+        ></div>
+        <div
+          class="absolute bottom-10 right-10 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl"
+        ></div>
+
+        <div
+          class="max-w-6xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10"
+        >
+          <!-- Left Content -->
+          <div class="text-center md:text-left">
+            <p
+              class="text-cyan-400 font-semibold tracking-widest uppercase mb-5"
+            >
+              Welcome To My Portfolio
+            </p>
+
+            <h1
+              class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight"
+            >
+              Hi, I'm
+              <span class="text-cyan-400">Chanrithi</span>
+              <span class="block text-white mt-2">Choch</span>
+            </h1>
+
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-300 mt-6">
+              Full-Stack Developer
+            </h2>
+
+            <p
+              class="text-slate-400 text-base md:text-lg leading-relaxed mt-6 max-w-xl mx-auto md:mx-0"
+            >
+              I am an Information Technology student who loves coding and
+              building modern websites and web applications. My goal is to
+              become a successful Full-Stack Developer.
+            </p>
+
+            <!-- Buttons -->
+            <div
+              class="flex flex-wrap justify-center md:justify-start gap-4 mt-8"
+            >
+              <a
+                href="projects.html"
+                class="bg-cyan-500 text-slate-950 px-7 py-3 rounded-lg font-bold hover:bg-cyan-400 hover:-translate-y-1 transition duration-300 shadow-lg shadow-cyan-500/20"
+              >
+                View My Projects →
+              </a>
+
+              <a
+                href="contact.html"
+                class="border border-cyan-400 text-cyan-400 px-7 py-3 rounded-lg font-bold hover:bg-cyan-500 hover:text-slate-950 transition duration-300"
+              >
+                Contact Me
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="flex justify-center md:justify-start gap-5 mt-10">
+              <a
+                href="https://github.com/chochchanrithi"
+                target="_blank"
+                class="text-slate-400 hover:text-cyan-400 font-medium transition"
+              >
+                GitHub
+              </a>
+
+              <a
+                href="https://www.facebook.com/share/1D8rubX7gj/"
+                target="_blank"
+                class="text-slate-400 hover:text-cyan-400 font-medium transition"
+              >
+                Facebook
+              </a>
+
+              <a
+                href="https://t.me/ChanrithiKH"
+                target="_blank"
+                class="text-slate-400 hover:text-cyan-400 font-medium transition"
+              >
+                Telegram
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Profile Image -->
+          <div class="flex justify-center items-center">
+            <div class="relative">
+              <!-- Glow Effect -->
+              <div
+                class="absolute inset-0 bg-cyan-500 rounded-full blur-3xl opacity-20"
+              ></div>
+
+              <!-- Profile Image -->
+              <div
+                class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full p-2 border-2 border-cyan-400 shadow-2xl shadow-cyan-500/20"
+              >
+                <img
+                  src="/Images/me.jpg"
+                  alt="Chanrithi Choch Profile"
+                  class="w-full h-full object-cover rounded-full"
+                />
+              </div>
+
+              <!-- Floating Badge -->
+              <div
+                class="absolute -bottom-4 -right-3 bg-slate-800 border border-cyan-400 rounded-xl px-5 py-3 shadow-xl"
+              >
+                <p class="text-cyan-400 font-bold text-sm">IT Student</p>
+
+                <p class="text-slate-300 text-xs mt-1">Future Developer 🚀</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Short Section -->
+      <section class="py-16 px-6 bg-slate-900 border-y border-slate-800">
+        <div class="max-w-6xl mx-auto text-center">
+          <p
+            class="text-cyan-400 uppercase tracking-widest font-semibold text-sm mb-3"
+          >
+            What I Do
+          </p>
+
+          <h2 class="text-3xl md:text-4xl font-bold mb-12">
+            My Development Journey
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Card 1 -->
+            <div
+              class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-cyan-400 hover:-translate-y-2 transition duration-300"
+            >
+              <div class="text-4xl mb-4">💻</div>
+
+              <h3 class="text-xl font-bold mb-3">Frontend Development</h3>
+
+              <p class="text-slate-400 text-sm leading-relaxed">
+                Creating responsive and beautiful websites using HTML, CSS,
+                JavaScript and Tailwind CSS.
+              </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+              class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-cyan-400 hover:-translate-y-2 transition duration-300"
+            >
+              <div class="text-4xl mb-4">⚙️</div>
+
+              <h3 class="text-xl font-bold mb-3">Backend Development</h3>
+
+              <p class="text-slate-400 text-sm leading-relaxed">
+                Learning PHP, MySQL and server-side programming to build
+                functional applications.
+              </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+              class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-cyan-400 hover:-translate-y-2 transition duration-300"
+            >
+              <div class="text-4xl mb-4">🚀</div>
+
+              <h3 class="text-xl font-bold mb-3">Full-Stack Development</h3>
+
+              <p class="text-slate-400 text-sm leading-relaxed">
+                Combining frontend and backend technologies to build complete
+                web applications.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="about.html"
+            class="inline-block mt-10 border border-cyan-400 text-cyan-400 px-7 py-3 rounded-lg font-bold hover:bg-cyan-500 hover:text-slate-950 transition duration-300"
+          >
+            Learn More About Me →
+          </a>
+        </div>
+      </section>
+
+      <!-- Featured Projects -->
+      <section class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+          <div class="text-center mb-12">
+            <p
+              class="text-cyan-400 uppercase tracking-widest font-semibold text-sm mb-3"
+            >
+              My Recent Work
+            </p>
+
+            <h2 class="text-3xl md:text-4xl font-bold">Featured Projects</h2>
+
+            <p class="text-slate-400 mt-4">
+              Some projects that I have built and am currently developing.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Project 1 -->
+            <div
+              class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden hover:border-cyan-400 hover:-translate-y-2 transition duration-300"
+            >
+              <img
+                src="/Images/me.jpg"
+                alt="Portfolio Project"
+                class="w-full h-70 object-cover"
+              />
+
+              <div class="p-6">
+                <span class="text-cyan-400 text-xs font-bold uppercase">
+                  Personal Project
+                </span>
+
+                <h3 class="text-xl font-bold mt-3 mb-3">Personal Portfolio</h3>
+
+                <p class="text-slate-400 text-sm leading-relaxed">
+                  A personal website to introduce myself, display my skills and
+                  showcase my development projects.
+                </p>
+
+                <p class="text-slate-500 text-xs mt-4">
+                  HTML • Tailwind CSS • JavaScript
+                </p>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div
+              class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden hover:border-cyan-400 hover:-translate-y-2 transition duration-300"
+            >
+              <img
+                src="/Images/teacher Seyha.jpg"
+                alt="POS Project"
+                class="w-full h-70 object-cover"
+              />
+
+              <div class="p-6">
+                <span class="text-green-400 text-xs font-bold uppercase">
+                  School Project
+                </span>
+
+                <h3 class="text-xl font-bold mt-3 mb-3">
+                  Mang Seyha Market POS
+                </h3>
+
+                <p class="text-slate-400 text-sm leading-relaxed">
+                  A Point of Sale system designed to manage sales, products,
+                  inventory and reports.
+                </p>
+
+                <p class="text-slate-500 text-xs mt-4">
+                  HTML • CSS • JavaScript • PHP • MySQL
+                </p>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div
+              class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden hover:border-cyan-400 hover:-translate-y-2 transition duration-300"
+            >
+              <img
+                src="/Images/E.jpg"
+                alt="E-commerce Project"
+                class="w-full h-70 object-cover"
+              />
+
+              <div class="p-6">
+                <span class="text-yellow-400 text-xs font-bold uppercase">
+                  Learning Project
+                </span>
+
+                <h3 class="text-xl font-bold mt-3 mb-3">E-commerce Website</h3>
+
+                <p class="text-slate-400 text-sm leading-relaxed">
+                  An online shopping website concept with product listings and a
+                  shopping experience.
+                </p>
+
+                <p class="text-slate-500 text-xs mt-4">
+                  HTML • CSS • JavaScript
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-12">
+            <a
+              href="projects.html"
+              class="bg-cyan-500 text-slate-950 px-8 py-3 rounded-lg font-bold hover:bg-cyan-400 transition duration-300"
+            >
+              View All Projects →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call To Action -->
+      <section class="px-6 py-20 bg-slate-900 border-y border-slate-800">
+        <div class="max-w-4xl mx-auto text-center">
+          <p
+            class="text-cyan-400 font-semibold uppercase tracking-widest text-sm mb-4"
+          >
+            Let's Work Together
+          </p>
+
+          <h2 class="text-3xl md:text-5xl font-extrabold leading-tight">
+            Have a Project in Mind?
+          </h2>
+
+          <p class="text-slate-400 mt-6 leading-relaxed max-w-2xl mx-auto">
+            I am always interested in learning new technologies, building useful
+            projects and connecting with other developers.
+          </p>
+
+          <a
+            href="contact.html"
+            class="inline-block mt-8 bg-cyan-500 text-slate-950 px-8 py-3 rounded-lg font-bold hover:bg-cyan-400 hover:-translate-y-1 transition duration-300"
+          >
+            Contact Me →
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-8 px-6">
+      <div
+        class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-5"
+      >
+        <!-- Footer Logo -->
+        <h2 class="text-xl font-extrabold">
+          RITHII
+          <span class="text-blue-500">D</span
+          ><span class="text-green-500">E</span
+          ><span class="text-red-500">V</span>
+        </h2>
+
+        <!-- Copyright -->
+        <p class="text-slate-400 text-xl text-center">
+          © 2026 Chanrithi Choch. All Rights Reserved.
+        </p>
+
+        <!-- Back To Top -->
+        <a
+          href="#"
+          class="text-cyan-400 hover:text-cyan-300 text-xl font-medium transition"
+        >
+          Back to Top ↑
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
